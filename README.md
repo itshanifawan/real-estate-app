@@ -1,3 +1,12 @@
+
+
+<img width="1536" height="1024" alt="ChatGPT Image Aug 21, 2026, 02_27_07 PM" src="https://github.com/user-attachments/assets/e267ddaa-8ada-4238-b63b-85c322912d4e" />
+<img width="1536" height="1024" alt="ChatGPT Image Aug 21, 2026, 02_22_17 PM" src="https://github.com/user-attachments/assets/71aa4d19-030c-471c-a00b-8307a96c507d" />
+
+
+<img width="1536" height="1024" alt="ChatGPT Image Aug 21, 2026, 02_13_59 PM" src="https://github.com/user-attachments/assets/bef93136-61f0-496d-898c-205926c5269a" />
+
+
 # Hanif — Real Estate Admin Dashboard
 
 Next.js 14 (App Router) + TypeScript + Tailwind CSS admin dashboard for a real-estate business.
